@@ -1,6 +1,6 @@
-#include <graphics/mesh.h>
+#include <unique/graphics/mesh.h>
 
-using namespace Engine::Graphics;
+using namespace Unique::Graphics;
 
 Mesh::Mesh(std::vector<glm::vec3> vertices) : VAO(0), VBO(0)
 {

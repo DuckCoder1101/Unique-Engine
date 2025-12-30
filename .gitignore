@@ -11,6 +11,7 @@ cmake_install.cmake
 Makefile
 build.ninja
 rules.ninja
+CMakeUserPresets.json
 
 ############################################
 # Dependencies baixadas por CMake
@@ -70,3 +71,7 @@ Desktop.ini
 *.temp
 *.cache
 *.swp
+
+#TESTS
+tests/
+include/unique/tests/

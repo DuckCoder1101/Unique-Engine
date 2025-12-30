@@ -1,36 +1,25 @@
 #include <iostream>
 
-#include <core/application.h>
-#include <core/time.h>
-#include <core/window.h>
-#include <core/input.h>
+#include <unique/core/application.h>
+#include <unique/core/time.h>
+#include <unique/core/window.h>
+#include <unique/core/input.h>
 
-#include <graphics/renderer.h>
+#include <unique/graphics/renderer.h>
 
-using namespace Engine::Graphics;
-using namespace Engine::Core;
-
-// Criação
-Application::Application() {}
-
-// Limpeza
-Application::~Application()
-{
-  onShutdown();
-
-  delete window;
-}
+using namespace Unique::Graphics;
+using namespace Unique::Core;
 
 void Application::onStart() {}
 void Application::onUpdate(double dt) {}
 void Application::onShutdown() {}
 
-void Application::run()
+void Application::run(const char *title, int width, int height)
 {
-  inputManager = new InputManager();
-  window = new Window(800, 600, "Minha engine", inputManager);
+  inputManager = std::make_unique<InputManager>();
+  window = std::make_unique<Window>(title, width, height, inputManager.get());
 
-  renderer = new Renderer();
+  renderer = std::make_unique<Renderer>();
 
   onStart();
   loop();
@@ -55,4 +44,6 @@ void Application::loop()
     window->swapBuffers();
     window->pollEvents();
   }
+
+  onShutdown();
 }

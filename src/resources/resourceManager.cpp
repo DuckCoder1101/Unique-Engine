@@ -1,16 +1,15 @@
-#include <resources/resourceManager.h>
+#include <unique/resources/resourceManager.h>
 
-using namespace Engine::Resources;
+using namespace Unique::Resources;
 
-
-std::unordered_map<std::string, std::shared_ptr<Engine::Graphics::Mesh>> ResourceManager::meshes{};
+std::unordered_map<std::string, std::shared_ptr<Unique::Graphics::Mesh>> ResourceManager::meshes{};
 
 void ResourceManager::shutdown()
 {
   meshes.clear();
 }
 
-std::shared_ptr<Engine::Graphics::Mesh> ResourceManager::loadMesh(const std::string &key, const std::vector<glm::vec3> &vertices)
+std::shared_ptr<Unique::Graphics::Mesh> ResourceManager::loadMesh(const std::string &key, const std::vector<glm::vec3> &vertices)
 {
   auto exists = meshes.find(key);
 
@@ -25,7 +24,7 @@ std::shared_ptr<Engine::Graphics::Mesh> ResourceManager::loadMesh(const std::str
   return mesh;
 }
 
-std::shared_ptr<Engine::Graphics::Mesh> ResourceManager::getMesh(const std::string &key)
+std::shared_ptr<Unique::Graphics::Mesh> ResourceManager::getMesh(const std::string &key)
 {
   auto mesh = meshes.find(key);
 

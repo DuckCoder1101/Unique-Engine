@@ -1,15 +1,16 @@
 #pragma once
 
 #include <vector>
-#include <glad/glad.h>
+#include <glad/gl.h>
+#include <GLFW/glfw3.h>
 
-namespace Engine::SceneSpace
+namespace Unique::SceneSpace
 {
   class Scene;
   class Camera;
 }
 
-namespace Engine::Graphics
+namespace Unique::Graphics
 {
   class Renderer
   {
@@ -24,22 +25,22 @@ namespace Engine::Graphics
       shutdown();
     }
 
-    Engine::SceneSpace::Scene *getScene() const
+    Unique::SceneSpace::Scene *getScene() const
     {
       return scene;
     }
 
-    Engine::SceneSpace::Camera *getCamera() const
+    Unique::SceneSpace::Camera *getCamera() const
     {
       return camera;
     }
 
-    void setScene(Engine::SceneSpace::Scene *scene)
+    void setScene(Unique::SceneSpace::Scene *scene)
     {
       this->scene = scene;
     }
 
-    void setCamera(Engine::SceneSpace::Camera *camera)
+    void setCamera(Unique::SceneSpace::Camera *camera)
     {
       this->camera = camera;
     }
@@ -59,8 +60,8 @@ namespace Engine::Graphics
     void shutdown();
 
   private:
-    Engine::SceneSpace::Camera *camera = nullptr;
-    Engine::SceneSpace::Scene *scene = nullptr;
+    Unique::SceneSpace::Camera *camera = nullptr;
+    Unique::SceneSpace::Scene *scene = nullptr;
 
     GLuint shaderProgram;
     GLuint viewLoc, projLoc, modelLoc;

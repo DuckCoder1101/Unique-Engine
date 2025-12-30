@@ -1,9 +1,9 @@
 #include <algorithm>
 
-#include <scene/gameObject.h>
-#include <scene/scene.h>
+#include <unique/scene/gameObject.h>
+#include <unique/scene/scene.h>
 
-namespace Engine::SceneSpace
+namespace Unique::SceneSpace
 {
   void Scene::addObject(std::unique_ptr<GameObject> obj)
   {

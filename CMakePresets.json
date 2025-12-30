@@ -1,17 +1,30 @@
 {
-  "version": 8,
-  "configurePresets": [
-    {
-      "name": "GCC 15.1.0 x86_64-w64-mingw32 (mingw64)",
-      "displayName": "GCC 15.1.0 x86_64-w64-mingw32 (mingw64)",
-      "description": "Usando compiladores: C = C:\\msys64\\mingw64\\bin\\gcc.exe, CXX = C:\\msys64\\mingw64\\bin\\g++.exe",
-      "binaryDir": "${sourceDir}/out/build/${presetName}",
-      "cacheVariables": {
-        "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/install/${presetName}",
-        "CMAKE_C_COMPILER": "C:/msys64/mingw64/bin/gcc.exe",
-        "CMAKE_CXX_COMPILER": "C:/msys64/mingw64/bin/g++.exe",
-        "CMAKE_BUILD_TYPE": "Debug"
-      }
-    }
-  ]
+	"version": 8,
+
+	"configurePresets": [
+		{
+			"name": "debug",
+			"displayName": "Debug Build",
+			"description": "Debug build com CMake + Ninja",
+			"generator": "Ninja",
+			"binaryDir": "${sourceDir}/build/debug",
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "Debug"
+			}
+		},
+		{
+			"name": "release",
+			"displayName": "Release Build",
+			"generator": "Ninja",
+			"binaryDir": "${sourceDir}/build/release",
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "Release"
+			}
+		}
+	],
+
+	"buildPresets": [
+		{ "name": "debug", "configurePreset": "debug" },
+		{ "name": "release", "configurePreset": "release" }
+	]
 }

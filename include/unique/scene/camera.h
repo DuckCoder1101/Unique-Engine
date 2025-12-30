@@ -1,12 +1,12 @@
 #pragma once
 
 #include <glm/glm.hpp>
-#include <scene/gameObject.h>
-#include <components/transform.h>
+#include <unique/scene/gameObject.h>
+#include <unique/components/transform.h>
 
-using namespace Engine::Components;
+using namespace Unique::Components;
 
-namespace Engine::SceneSpace
+namespace Unique::SceneSpace
 {
 
   class Camera : public GameObject

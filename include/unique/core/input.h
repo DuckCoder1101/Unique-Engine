@@ -3,7 +3,7 @@
 #include <glm/glm.hpp>
 #include <unordered_map>
 
-namespace Engine::Core
+namespace Unique::Core
 {
   class InputManager
   {

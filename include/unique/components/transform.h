@@ -4,9 +4,9 @@
 #include <glm/gtc/quaternion.hpp>
 #include <vector>
 
-#include <components/component.h>
+#include <unique/components/component.h>
 
-namespace Engine::Components
+namespace Unique::Components
 {
 
   class Transform : public Component

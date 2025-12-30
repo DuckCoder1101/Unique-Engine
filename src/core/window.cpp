@@ -1,11 +1,12 @@
 #include <iostream>
-#include <glad/glad.h>
+
+#include <glad/gl.h>
 #include <GLFW/glfw3.h>
 
-#include <core/input.h>
-#include <core/window.h>
+#include <unique/core/input.h>
+#include <unique/core/window.h>
 
-using namespace Engine::Core;
+using namespace Unique::Core;
 
 bool Window::create()
 {
@@ -32,7 +33,7 @@ bool Window::create()
 
   glfwMakeContextCurrent(window);
 
-  if (!gladLoadGLLoader((GLADloadproc)glfwGetProcAddress))
+  if (!gladLoadGL(glfwGetProcAddress))
   {
     std::cerr << "Failed to init GLAD\n";
     return false;

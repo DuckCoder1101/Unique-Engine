@@ -1,16 +1,16 @@
 #pragma once
 
-namespace Engine::SceneSpace
+namespace Unique::SceneSpace
 {
   class GameObject;
 }
 
-namespace Engine::Components
+namespace Unique::Components
 {
   class Component
   {
   public:
-    Engine::SceneSpace::GameObject *getGameObject()
+    Unique::SceneSpace::GameObject *getGameObject()
     {
       return gameObject;
     }
@@ -21,7 +21,7 @@ namespace Engine::Components
     virtual void onUpdate(double dt) = 0;
 
   protected:
-  Engine::SceneSpace::GameObject *gameObject = nullptr;
-  friend class Engine::SceneSpace::GameObject;
+    Unique::SceneSpace::GameObject *gameObject = nullptr;
+    friend class Unique::SceneSpace::GameObject;
   };
 }

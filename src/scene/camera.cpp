@@ -2,11 +2,11 @@
 #include <glm/gtc/quaternion.hpp>
 #include <glm/gtc/matrix_transform.hpp>
 
-#include <scene/camera.h>
-#include <scene/gameObject.h>
+#include <unique/scene/camera.h>
+#include <unique/scene/gameObject.h>
 
-using namespace Engine::SceneSpace;
-using namespace Engine::Components;
+using namespace Unique::SceneSpace;
+using namespace Unique::Components;
 
 Camera::Camera(float ar, float fov, float np, float fp) : GameObject()
 {

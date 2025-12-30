@@ -4,9 +4,9 @@
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/quaternion.hpp>
 
-#include <components/transform.h>
+#include <unique/components/transform.h>
 
-using namespace Engine::Components;
+using namespace Unique::Components;
 
 void Transform::setParent(Transform *newParent)
 {

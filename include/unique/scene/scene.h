@@ -3,7 +3,7 @@
 #include <vector>
 #include <unordered_set>
 
-namespace Engine::SceneSpace
+namespace Unique::SceneSpace
 {
   class GameObject;
 

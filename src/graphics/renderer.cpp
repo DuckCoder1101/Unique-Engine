@@ -2,21 +2,21 @@
 #include <fstream>
 #include <string>
 
-#include <glad/glad.h>
+#include <glad/gl.h>
 #include <glm/glm.hpp>
 #include <glm/gtc/type_ptr.hpp>
 
-#include <scene/camera.h>
-#include <scene/scene.h>
+#include <unique/scene/camera.h>
+#include <unique/scene/scene.h>
 
-#include <graphics/mesh.h>
+#include <unique/graphics/mesh.h>
 
-#include <components/render.h>
+#include <unique/components/render.h>
 
-#include <graphics/renderer.h>
+#include <unique/graphics/renderer.h>
 
-using namespace Engine::Graphics;
-using namespace Engine::Components;
+using namespace Unique::Graphics;
+using namespace Unique::Components;
 
 GLuint Renderer::loadShaderFromFile(const char *filePath, GLenum shaderType)
 {

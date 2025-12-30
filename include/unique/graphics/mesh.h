@@ -1,10 +1,11 @@
 #pragma once
 
-#include <glad/glad.h>
+#include <glad/gl.h>
+#include <GLFW/glfw3.h>
 #include <glm/glm.hpp>
 #include <vector>
 
-namespace Engine::Graphics
+namespace Unique::Graphics
 {
   class Mesh
   {

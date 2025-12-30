@@ -2,14 +2,14 @@
 
 struct GLFWwindow;
 
-namespace Engine::Core
+namespace Unique::Core
 {
   class InputManager;
 
   class Window
   {
   public:
-    Window(int width, int height, const char *title, InputManager *im): width(width), height(height), title(title), inputManager(im)
+    Window(const char *title, int width, int height, InputManager *im) : width(width), height(height), title(title), inputManager(im)
     {
       create();
     }
