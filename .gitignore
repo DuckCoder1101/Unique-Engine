@@ -1,0 +1,77 @@
+############################################
+# Build / Binary outputs
+############################################
+build/
+bin/
+out/
+dist/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build.ninja
+rules.ninja
+CMakeUserPresets.json
+
+############################################
+# Dependencies baixadas por CMake
+############################################
+_deps/
+
+############################################
+# Compilers (Windows / MinGW / MSVC / GCC)
+############################################
+*.obj
+*.o
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.exe
+*.so
+*.dylib
+
+############################################
+# Logs / Crash dumps
+############################################
+*.log
+*.stackdump
+
+############################################
+# IDEs
+############################################
+
+# VSCode
+.vscode/
+.vscode-test/
+
+# CLion / JetBrains
+.idea/
+
+# Visual Studio
+.vs/
+
+############################################
+# OS Stuff
+############################################
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+############################################
+# Temporary files
+############################################
+*.tmp
+*.temp
+*.cache
+*.swp
+
+#TESTS
+tests/
+include/unique/tests/
