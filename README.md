@@ -41,6 +41,7 @@ Ela nasceu como um projeto pessoal, mas está crescendo em algo cada vez mais s�
 ---
 
 ## Estrutura do projeto
+```
 UniqueEngine/
 ├ src/
 │ ├ core/ → Application, Window, Time, Input
@@ -52,7 +53,7 @@ UniqueEngine/
 ├ include/unique
 ├ assets/
 └ CMakeLists.txt
-
+```
 ---
 
 ## 🚀 Como Usar (Quick Start)
